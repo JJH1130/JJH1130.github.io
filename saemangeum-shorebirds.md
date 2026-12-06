@@ -14,7 +14,7 @@ Figure 1 shows the two study areas. I drew both areas by hand on [geojson.io](ht
 
 <iframe src="img/saemangeum-site-map.html" width="100%" height="430px" frameborder="0" scrolling="no"></iframe>
 
-*Figure 1. The two study sites. Basemap: Esri World Imagery.*
+*Figure 1. The two study sites.*
 
 **Research question:** How did land cover change inside the Saemangeum seawall, and did shorebird records move from Saemangeum to the Geum Estuary?
 
@@ -22,7 +22,7 @@ Figure 1 shows the two study areas. I drew both areas by hand on [geojson.io](ht
 - **Land cover data:** I used the official land cover maps from the Korean Ministry of Environment (Environmental Geographic Information Service). I used the Level 1 maps, which have 30m pixels and seven classes: Urban, Agriculture, Forest, Grassland, Wetland, Barren, and Water. I used three maps, for 2001, 2010, and 2019. They show the bay before, just after, and long after the seawall was closed. Each map comes as 49 separate sheets, so I merged the sheets into one file for each year in ArcGIS Pro. The steps are written in the notebook.
 - **Land cover analysis:** I clipped each map to the Saemangeum area, counted the pixels of each class, and changed the counts to area (one pixel = 0.0009 km²).
 - **Shorebird data:** I downloaded all records of the sandpiper family (Scolopacidae) in South Korea from 2000 to 2025 from the Global Biodiversity Information Facility (GBIF). I used the family, not one species, because there were too few records of one species at these sites.
-- **Shorebird analysis:** I kept the records that fall inside each study area. The number of GBIF records in Korea grew a lot over time, from 75 in 2000 to more than 15,000 in 2025, because more people use apps like eBird. So I did not use the raw number of records. Instead, I calculated the **share**: the records in each site divided by all records in Korea in the same period. There were only a few records in each year, so I put the years into four periods: 2000–2005 (before the seawall closed), 2006–2012, 2013–2019, and 2020–2025.
+- **Shorebird analysis:** I kept the records that fall inside each study area. The number of GBIF records in Korea grew a lot over time, from 75 in 2000 to more than 15,000 in 2025, because more people use apps like eBird. So I did not use the raw number of records. Instead, I calculated the share of records. This is the number of records in each site divided by all records in Korea in the same period. There were only a few records in each year, so I put the years into four periods: 2000–2005 (before the seawall closed), 2006–2012, 2013–2019, and 2020–2025.
 - **Why not NDBI or administrative boundaries:** At first, I planned to use the Normalized Difference Built-up Index (NDBI) from satellite images to find new land inside the seawall. However, NDBI cannot tell water from tidal flats well, and the change from tidal flat to land is the main point of this project. So I used the official land cover maps instead. I also did not use city or county boundaries, because many shorebird records are on tidal flats outside these boundaries.
 - **Beyond the class assignments:** In class, we used NDVI to look at vegetation, and GBIF to look at one species over one year. In this project, I used a new dataset (Korean land cover maps), combined a raster dataset with GBIF records, used a whole bird family over 26 years, and compared two sites. I also used the share of records instead of the raw count, so that years with very different numbers of records can be compared.
 
