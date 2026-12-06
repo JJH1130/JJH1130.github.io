@@ -38,7 +38,7 @@ The full code is available in [this notebook](https://github.com/JJH1130/jjh1130
 
 In 2001 and 2010, almost all of the area inside the seawall was water. In these two maps, the tidal flats are also in the Water class. By 2019, a lot of new land appeared, especially wetland (purple), barren land (light blue), and agriculture (yellow) in the south and east.
 
-<iframe src="img/saemangeum-landcover-area.html" width="100%" height="380px" frameborder="0" scrolling="no"></iframe>
+<iframe src="img/saemangeum-landcover-area.html" width="100%" height="340px" frameborder="0" scrolling="no"></iframe>
 
 *Figure 3. Area of each land cover class inside the Saemangeum seawall (except water), 2001, 2010, and 2019.*
 
