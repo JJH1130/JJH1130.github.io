@@ -62,15 +62,6 @@ Most of the change happened between 2010 and 2019, a few years after the seawall
 
 *Figure 4. Share of all GBIF shorebird (Scolopacidae) records in Korea found in each site, by period.*
 
-*Table 2. Number of shorebird records in Korea and the share of records in each site, by period.*
-
-| Period | Records in Korea | Saemangeum share | Geum Estuary share |
-|---|---|---|---|
-| 2000–2005 | 1,159 | 2.7% | 7.7% |
-| 2006–2012 | 1,789 | 1.6% | 22.7% |
-| 2013–2019 | 9,304 | 1.7% | 21.6% |
-| 2020–2025 | 46,694 | 0.7% | 12.0% |
-
 After the seawall closed in 2006, the Saemangeum share went down from 2.7% to 1.6%, and it was the lowest (0.7%) in the last period. At the same time, the Geum Estuary share went up about three times, from 7.7% to 22.7%. In 2020–2025, both shares went down. This is likely because the number of records grew very fast all over Korea (from 9,304 to 46,694), so any one site became a smaller part of the total. Still, the Geum Estuary share in the last period was higher than before the seawall.
 
 ## 4. Interpretation
