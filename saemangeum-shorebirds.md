@@ -1,18 +1,24 @@
 # Where Did the Shorebirds Go After the Saemangeum Seawall?
 
 ## 1. Background and Study Area
-Most shorebirds in Korea are migrating birds. Every year, they fly thousands of kilometers between their winter homes in Australia and Southeast Asia and their breeding areas in Siberia and Alaska. This route is called the East Asian–Australasian Flyway. On the way, they stop on the tidal flats of the Yellow Sea in spring and fall. At low tide, the mud is exposed, and the birds eat clams, worms, and other small animals that live in it. These stops give them the energy to finish their journey (Lee et al., 2018).
+Most shorebirds in Korea are migrating birds. Every year, they fly thousands of kilometers between their winter homes in Australia and Southeast Asia and their breeding areas in Siberia and Alaska. This route is called the East Asian–Australasian Flyway. On the way, they stop on the tidal flats of the Yellow Sea in spring and fall. At low tide, the mud is exposed, and the birds eat clams, worms, and other small animals in it to get energy for the rest of their journey (Lee et al., 2018).
 
 However, these tidal flats are disappearing. Using satellite images, Murray et al. (2014) found that 28% of the tidal flats in the Yellow Sea that existed in the 1980s were gone by the late 2000s, mostly because of land reclamation for cities, industry, and farms. Shorebirds that depend on Yellow Sea tidal flats are also declining quickly (Studds et al., 2017).
 
 Saemangeum, on the west coast of South Korea, was one of the most important stops for shorebirds in the Yellow Sea. Before the seawall, it supported at least 330,000 shorebirds every year, including about 30% of the world population of Great Knots (*Calidris tenuirostris*) (Moores et al., 2016). In April 2006, a 33km seawall closed the bay from the sea. After that, shorebird numbers at Saemangeum dropped by about 95% (Lee et al., 2018).
 
-Right next to Saemangeum, to the north, is the Geum Estuary. Its tidal flats are still open to the sea, and the tidal flats on its north side (Seocheon Getbol) became a UNESCO World Heritage Site in 2021 (UNESCO, 2021). Because it is so close, the Geum Estuary is the most likely place for the birds to go if they moved.
+Right next to Saemangeum, to the north, is the Geum Estuary. Its tidal flats are still open to the sea, and the tidal flats on its north side became a UNESCO World Heritage Site in 2021 (UNESCO, 2021). Because it is so close, the Geum Estuary is the most likely place for the birds to go if they moved.
+
+
+Figure 1 shows the two study areas. I drew both areas by hand on [geojson.io](https://geojson.io) using satellite images. The Saemangeum area (red) follows the seawall. The Geum Estuary area (yellow) covers the tidal flats between the river mouth and the open sea.
+
+<iframe src="img/saemangeum-site-map.html" width="100%" height="430px" frameborder="0" scrolling="no"></iframe>
+
+*Figure 1. The two study sites. Basemap: Esri World Imagery.*
 
 **Research question:** How did land cover change inside the Saemangeum seawall, and did shorebird records move from Saemangeum to the Geum Estuary?
 
 ## 2. Data and Methods
-- **Study area:** I drew two areas by hand on [geojson.io](https://geojson.io) using satellite images (Figure 1). The Saemangeum area follows the seawall. The Geum Estuary area covers the tidal flats between the river mouth and the open sea, including Yubu Island and the Janghang coast. The two areas do not overlap.
 - **Land cover data:** I used the official land cover maps from the Korean Ministry of Environment (Environmental Geographic Information Service). I used the Level 1 maps, which have 30m pixels and seven classes: Urban, Agriculture, Forest, Grassland, Wetland, Barren, and Water. I used three maps, for 2001, 2010, and 2019. They show the bay before, just after, and long after the seawall was closed. Each map comes as 49 separate sheets, so I merged the sheets into one file for each year in ArcGIS Pro. The steps are written in the notebook.
 - **Land cover analysis:** I clipped each map to the Saemangeum area, counted the pixels of each class, and changed the counts to area (one pixel = 0.0009 km²).
 - **Shorebird data:** I downloaded all records of the sandpiper family (Scolopacidae) in South Korea from 2000 to 2025 from the Global Biodiversity Information Facility (GBIF). I used the family, not one species, because there were too few records of one species at these sites.
@@ -21,10 +27,6 @@ Right next to Saemangeum, to the north, is the Geum Estuary. Its tidal flats are
 - **Beyond the class assignments:** In class, we used NDVI to look at vegetation, and GBIF to look at one species over one year. In this project, I used a new dataset (Korean land cover maps), combined a raster dataset with GBIF records, used a whole bird family over 26 years, and compared two sites. I also used the share of records instead of the raw count, so that years with very different numbers of records can be compared.
 
 The full code is available in [this notebook](https://github.com/JJH1130/jjh1130.github.io/blob/main/notebooks/saemangeum-shorebirds.ipynb).
-
-<iframe src="img/saemangeum-site-map.html" width="100%" height="470px" frameborder="0" scrolling="no"></iframe>
-
-*Figure 1. The two study sites. Red: the area inside the Saemangeum seawall. Yellow: the Geum Estuary. Basemap: Esri World Imagery.*
 
 ## 3. Results
 
