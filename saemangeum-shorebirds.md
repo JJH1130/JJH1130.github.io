@@ -95,7 +95,7 @@ In summary, after the Saemangeum seawall was closed in 2006, about 62 km² of wa
 In future work, it would be good to compare these results with long-term bird count surveys, and to use records per checklist to control for birdwatcher effort.
 
 ## References
-- GBIF.org (2026). *GBIF Occurrence Download* (Scolopacidae, South Korea, 2000–2025), download key 0011495-261118162104854.
+- GBIF.org (2026). *GBIF Occurrence Download* (Scolopacidae, South Korea, 2000–2025), download key 0011495-261118162104854. https://doi.org/10.15468/dl.9sghr5
 - Kim, S., Kim, T.-K., Jeong, J.-H., Yang, C.-H., Lee, J.-H., Choi, W.-Y., Kim, Y.-D., Kim, S.-J., & Seong, K.-Y. (2012). Characteristics of vegetation on soils having different salinity in recently reclaimed Saemangeum region of Korea. *Korean Journal of Weed Science, 32*(1), 1–9. https://doi.org/10.5660/KJWS.2012.32.1.1
 - Koo, B.-J., Shin, S.-H., & Lee, S. (2008). Changes in benthic macrofauna of the Saemangeum tidal flat as result of a drastic tidal reduction. *Ocean and Polar Research, 30*(4), 485–495. https://doi.org/10.4217/OPR.2008.30.4.485
 - Korean Ministry of Environment. *Land cover maps (Level 1, 30m), 2001, 2010, and 2019*. Environmental Geographic Information Service (EGIS). https://egis.me.go.kr
