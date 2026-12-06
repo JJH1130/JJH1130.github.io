@@ -9,7 +9,6 @@ Saemangeum, on the west coast of South Korea, was one of the most important stop
 
 Right next to Saemangeum, to the north, is the Geum Estuary. Its tidal flats are still open to the sea, and the tidal flats on its north side became a UNESCO World Heritage Site in 2021 (UNESCO, 2021). Because it is so close, the Geum Estuary is the most likely place for the birds to go if they moved.
 
-
 Figure 1 shows the two study areas. I drew both areas by hand on [geojson.io](https://geojson.io) using satellite images. The Saemangeum area (red) follows the seawall. The Geum Estuary area (yellow) covers the tidal flats between the river mouth and the open sea.
 
 <iframe src="img/saemangeum-site-map.html" width="100%" height="430px" frameborder="0" scrolling="no"></iframe>
@@ -20,7 +19,7 @@ Figure 1 shows the two study areas. I drew both areas by hand on [geojson.io](ht
 
 ## 2. Data and Methods
 - **Land cover data:** I used the official land cover maps from the Korean Ministry of Environment ([Environmental Geographic Information Service](https://egis.me.go.kr)). I used the Level 1 maps, which have 30m pixels and seven classes: Urban, Agriculture, Forest, Grassland, Wetland, Barren, and Water. I used three maps, for 2001, 2010, and 2019. They show the bay before, just after, and long after the seawall was closed. Each map comes as 49 separate sheets, so I merged the sheets into one file for each year in ArcGIS Pro. The steps are written in the notebook.
-- **Land cover analysis:** I clipped each map to the Saemangeum area, counted the pixels of each class, and changed the counts to area (one pixel = 0.0009 km²).
+- **Land cover analysis:** I clipped each map to the Saemangeum area, counted the pixels of each class, and changed the counts to area (one pixel = 0.0009km²).
 - **Shorebird data:** I downloaded all records of the sandpiper family (Scolopacidae) in South Korea from 2000 to 2025 from the [Global Biodiversity Information Facility (GBIF)](https://www.gbif.org). I used the family, not one species, because there were too few records of one species at these sites.
 - **Shorebird analysis:** I kept the records that fall inside each study area. The number of GBIF records in Korea grew a lot over time, from 75 in 2000 to more than 15,000 in 2025. This is likely because more people now report birds with apps like eBird. So I did not use the raw number of records. Instead, I calculated the share of records. This is the number of records in each site divided by all shorebird (Scolopacidae) records in Korea in the same period. There were only a few records in each year, so I put the years into four periods: 2000–2005 (before the seawall closed), 2006–2012, 2013–2019, and 2020–2025.
 
@@ -40,7 +39,7 @@ In 2001 and 2010, almost all of the area inside the seawall was water. In these 
 
 *Figure 3. Area of each land cover class inside the Saemangeum seawall in 2001, 2010, and 2019.*
 
-From 2001 to 2019, water went down from 250.6km² to 188.2km², a loss of about 62km². Water is not shown in Figure 3, because it is much larger than the other classes. The 62km² of lost water all became other land cover classes, as shown in the table below.:
+From 2001 to 2019, water went down from 250.6km² to 188.2km², a loss of about 62km². Water is not shown in Figure 3, because it is much larger than the other classes. The 62km² of lost water all became other land cover classes, as shown in Table 1.
 
 *Table 1. Area of each land cover class inside the Saemangeum seawall in 2001, 2010, and 2019, and the change from 2001 to 2019 (km²).*
 
@@ -66,9 +65,9 @@ After the seawall closed in 2006, the Saemangeum share went down from 2.7% to 1.
 
 ## 4. Interpretation
 
-The land cover maps show that about 62km² of water inside the seawall became land. In the 2001 and 2010 maps, the tidal flats are part of the Water class, so this loss also includes tidal flats, which are the feeding ground of shorebirds. After the seawall closed, the tidal range inside it dropped sharply (Lee et al., 2008). Some flats were always exposed, and some were always under water. On the exposed flats, all the small animals that live in the mud died within 120 days because of the hot summer (Koo et al., 2008). Inside the seawall, the water gates were kept closed for a long time, so the water did not have enough oxygen. Because of this, most animals living at the bottom of the lake were gone in the summers of 2016 and 2018 (Sato et al., 2019). So the problem was not only that the water became land. The food that shorebirds depend on was also lost.
+The land cover maps show that about 62km² of water inside the seawall became land. In the 2001 and 2010 maps, the tidal flats are likely part of the Water class, so this loss also includes tidal flats, which are the feeding ground of shorebirds. After the seawall closed, the tidal range inside it dropped sharply (Lee et al., 2008). Some flats were always exposed, and some were always under water. On the exposed flats, all the small animals that live in the mud died within 120 days because of the hot summer (Koo et al., 2008). Inside the seawall, the water gates were kept closed for a long time, so the water did not have enough oxygen. Because of this, most animals living at the bottom of the lake were gone in the summers of 2016 and 2018 (Sato et al., 2019). So the problem was not only that the water became land. The food that shorebirds depend on was also lost.
 
-Wetland increased by 30 km², but this does not mean better habitat for shorebirds. On newly reclaimed land in Saemangeum, salt-tolerant plants such as sea aster and common reed grew, and the plant cover changed with how salty the soil was (Kim et al., 2012). This "wetland" is covered by plants and is no longer flooded by the tide. Shorebirds need open mud that is exposed at low tide (Studds et al., 2017; Lee et al., 2018), so this kind of wetland cannot replace the tidal flats.
+Wetland increased by 30km², but this does not mean better habitat for shorebirds. On newly reclaimed land in Saemangeum, salt-tolerant plants such as sea aster and common reed grew, and the plant cover changed with how salty the soil was (Kim et al., 2012). This "wetland" is covered by plants and is no longer flooded by the tide. Shorebirds need open mud that is exposed at low tide (Studds et al., 2017; Lee et al., 2018), so this kind of wetland cannot replace the tidal flats.
 
 The Geum Estuary share went up after 2006, which fits the idea that some birds started to use the nearby tidal flats instead. However, we need to be careful with this result. Lee et al. (2018) counted shorebirds in both areas from 2004 to 2013. They found that the number of shorebirds in the Geum Estuary went up by only 5–20%, while the number at Saemangeum dropped by about 95%. The increase in the Geum Estuary was much too small to make up for the loss. Moores et al. (2016) also found no evidence that most of the shorebirds from Saemangeum moved to other sites in Korea, and suggested that more birds died instead.
 
