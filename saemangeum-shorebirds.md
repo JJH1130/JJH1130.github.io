@@ -34,14 +34,15 @@ The full code is available in [this notebook](https://github.com/JJH1130/jjh1130
 
 *Figure 2. Land cover inside and around the Saemangeum seawall in 2001, 2010, and 2019. The black line is the Saemangeum study area.*
 
-In 2001 and 2010, almost all of the area inside the seawall was water. In these two maps, the tidal flats are also in the Water class. By 2019, a lot of new land appeared, especially wetland (purple), barren land (light blue), and agriculture (yellow) in the south and east.
+In 2001 and 2010, almost all of the area inside the seawall was water. In these two maps, the tidal flats are also in the Water class. By 2019, a lot of new land appeared, especially barren (light blue), wetland (purple), and agriculture (yellow) in the south and east.
 
 <iframe src="img/saemangeum-landcover-area.html" width="100%" height="340px" frameborder="0" scrolling="no"></iframe>
 
-*Figure 3. Area of each land cover class inside the Saemangeum seawall (except water), 2001, 2010, and 2019.*
+*Figure 3. Area of each land cover class inside the Saemangeum seawall in 2001, 2010, and 2019.*
 
-From 2001 to 2019, water went down from 250.6 km² to 188.2 km², a loss of about 62 km². Water is not shown in Figure 3, because it is much larger than the other classes. Almost all of this area became other classes:
+From 2001 to 2019, water went down from 250.6km² to 188.2km², a loss of about 62km². Water is not shown in Figure 3, because it is much larger than the other classes. The 62km² of lost water all became other land cover classes, as shown in the table below.:
 
+*Table 1. Area of each land cover class inside the Saemangeum seawall in 2001, 2010, and 2019, and the change from 2001 to 2019 (km²).*
 | Class | 2001 (km²) | 2010 (km²) | 2019 (km²) | Change |
 |---|---|---|---|---|
 | Water | 250.6 | 247.8 | 188.2 | −62.4 |
@@ -60,6 +61,7 @@ Most of the change happened between 2010 and 2019, a few years after the seawall
 
 *Figure 4. Share of all GBIF shorebird (Scolopacidae) records in Korea found in each site, by period.*
 
+*Table 2. Number of shorebird records in Korea and the share of records in each site, by period.*
 | Period | Records in Korea | Saemangeum share | Geum Estuary share |
 |---|---|---|---|
 | 2000–2005 | 1,159 | 2.7% | 7.7% |
